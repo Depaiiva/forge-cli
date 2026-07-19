@@ -1,6 +1,6 @@
 package main
 
-import "forge/cmd"
+import "github.com/Depaiiva/forge-cli/cmd"
 
 func main() {
 	cmd.Execute()
