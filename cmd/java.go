@@ -43,7 +43,7 @@ func executeJavaSetup(projectName string) {
 		os.Exit(1)
 	}
 
-	fmt.Printf("\n%s forged", projectName)
+	fmt.Printf("\n%s forged\n", projectName)
 
 	nvim := exec.Command("nvim", projectName)
 
